@@ -10,21 +10,21 @@ common workflows, centralizing the necessary tools
  
    
 ## Contents
-* [0. Installation](#installation)
-    * [0.1 Installing R](#installing-r)
-    * [0.2 Installing Dependencies](#installing-dependencies)
-    * [0.3 Installing smaR](#installing-smar)
-* [1. smaR data](#smaR-input)
-    * [1.1 smaR input](#smaR-input)
-    * [1.2 smaR output](#smaR-output)
-    * [1.3 Generate input and Tutorial data](#generate-input)
-* [2. Community Analysis: Alpha- and Beta-diversity](#community)
-    * [2.1 Alpha-diversity](#alpha-diversity)
-    * [2.2 Beta-diversity](#beta-diversity)
-* [3. Differential Abundance Analysis](#differential-abundance-analysis)
-    * [3.1 MaAsLin2](#maaslin2)
-    * [3.2 MaAsLin3](#maaslin3)
-    * [3.3 MaAsLin consensus](#consensus-maaslin)
+* [0. Installation](#0-installation)
+    * [0.1 Installing R](#01-installing-r)
+    * [0.2 Installing Dependencies](#02-installing-dependencies)
+    * [0.3 Installing smaR](#03-installing-smar)
+* [1. smaR data](#1-smaR-data)
+    * [1.1 smaR input](#11-smaR-input)
+    * [1.2 smaR output](#12-smaR-output)
+    * [1.3 Generate input and Tutorial data](#13-generate-input)
+* [2. Community Analysis: Alpha- and Beta-diversity](#2-Community-Analysys-Alpha-and-Beta-diversity)
+    * [2.1 Alpha-diversity](#21-alpha-diversity)
+    * [2.2 Beta-diversity](#22-beta-diversity)
+* [3. Differential Abundance Analysis](#3-Differential-Abundance-Analysis)
+    * [3.1 MaAsLin2](#31-MaAsLin2)
+    * [3.2 MaAsLin3](#32-MaAsLin3)
+    * [3.3 MaAsLin consensus](#33-MaAsLin-consensus)
     
 
 ## 0. Installation ##
@@ -278,7 +278,7 @@ This code produce the following plots, respectively:
 
 1-variable Violinplot Alpha Diversity |  2-variables boxplot Alpha Diversity
 :-------------------------:|:-------------------------:
-![image](/inst/images/alpha_diversity_violinplot.png) | ![image](/inst/images/alpha_diversity_plot3.png)
+![](https://github.com/NiCarlino/smaR/blob/main/inst/images/alpha_diversity_violinplot.png)| ![](https://github.com/NiCarlino/smaR/blob/main/inst/images/alpha_diversity_plot3.png)
 
 
 ### 2.2 Beta-diversity ###
@@ -331,7 +331,7 @@ This code produce the following plots, respectively:
 
 Scatterplot Beta Diversity |  Scatterplot Beta Alpha Diversity
 :-------------------------:|:-------------------------:
-![image](/inst/images/beta_diversity_plot.png) | ![image](/inst/images/beta_diversity_plot2.png)
+![](https://github.com/NiCarlino/smaR/blob/main/inst/images/beta_diversity_plot.png) | ![](https://github.com/NiCarlino/smaR/blob/main/inst/images/beta_diversity_plot2.png)
 
 
 ## 3. Differential Abundance Analysis ##
@@ -390,7 +390,7 @@ parameters in the maaslin2 input. The output of ``run_maaslin2()``
 is any different from the original, in sense that everything is exported as default, 
 such as the summary plot:
 
-![image](/inst/images/heatmap.png) 
+![](https://github.com/NiCarlino/smaR/blob/main/inst/images/heatmap.png)
 
 
 ### 3.2 MaAsLin3 ###
@@ -418,7 +418,7 @@ Similarly, *other_params* allows to tune any input parameter if the default
 setting are not appropriate, and also the output of ``run_maaslin3()``
 is exported as default, such as the summary plot:
 
-![image](https://github.com/NiCarlino/smaR/tree/main/inst/images/summary_plot.png) 
+![](https://github.com/NiCarlino/smaR/blob/main/inst/images/summary_plot.png)
 
 
 ### 3.3 MaAsLin consensus ###
@@ -448,10 +448,11 @@ plots are saved.
 
 A main visualization, representing the coherence:
 
-![image](/inst/images/venn_diagram_maaslin.png) 
+![](https://github.com/NiCarlino/smaR/blob/main/inst/images/venn_diagram_maaslin.png)
+
 and one more specific, with the top_features:
 
-![image](/inst/images/consensus_maaslin_plot_top_features.png) 
+![](https://github.com/NiCarlino/smaR/blob/main/inst/images/consensus_maaslin_plot_top_features.png)
 
 
 ## References
