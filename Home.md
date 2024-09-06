@@ -414,6 +414,10 @@ out_maas3 <- run_maaslin3(abundance_table,
 
 ```
 
+(**Note:** MaAsLin3 resulted much more resource demanding in the tests run,
+hence if run locally the parameter *cores=1* is suggested for machines with
+RAM < 12GB).
+
 Similarly, *other_params* allows to tune any input parameter if the default 
 setting are not appropriate, and also the output of ``run_maaslin3()``
 is exported as default, such as the summary plot:
