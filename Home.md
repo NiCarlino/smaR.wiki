@@ -278,7 +278,7 @@ This code produce the following plots, respectively:
 
 1-variable Violinplot Alpha Diversity |  2-variables boxplot Alpha Diversity
 :-------------------------:|:-------------------------:
-![](https://github.com/NiCarlino/smaR/blob/main/inst/images/alpha_diversity_violinplot.png)| ![](https://github.com/NiCarlino/smaR/blob/main/inst/images/alpha_diversity_plot3.png)
+![](https://github.com/NiCarlino/smaR/blob/main/inst/images/alpha_diversity_violinplot.png)| ![](https://github.com/NiCarlino/smaR/blob/main/inst/images/alpha_diversity_plot3_whitebkg.png)
 
 
 ### 2.2 Beta-diversity ###
@@ -452,7 +452,7 @@ A main visualization, representing the coherence:
 
 and one more specific, with the top_features:
 
-![](https://github.com/NiCarlino/smaR/blob/main/inst/images/consensus_maaslin_plot_top_features.png)
+![](https://github.com/NiCarlino/smaR/blob/main/inst/images/consensus_maaslin_plot_top_features_whitebkg.png)
 
 
 ## References
